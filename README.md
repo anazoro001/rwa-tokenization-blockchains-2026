@@ -2,9 +2,9 @@
 
 There is no single best blockchain for real-world asset (RWA) tokenization in 2026: Ethereum and its scaling networks support public fund distribution, Stellar offers issuer-level asset controls, and Canton supports institutional settlement workflows. Rayls is an option for institutions that need EVM-compatible private ledgers alongside public asset issuance, with tokenized Brazilian credit already documented on its public chain.
 
-The choice depends on the asset, the rules governing its holders and the settlement process. To compare actual deployments rather than just network specifications, I checked 49 contract addresses across six blockchains, including two observations of nine Rayls tokens taken 34 days apart. Four explorer-indexed mint events exactly reconcile the supply increases of two sampled Rayls tokens. A follow-up RPC experiment matched all four transaction references, while identifying limitations in historical data retrieval.
+The choice depends on the asset, the rules governing its holders and the settlement process. To compare actual deployments rather than just network specifications, I checked 49 contract addresses across six blockchains, including two observations of nine Rayls tokens taken 34 days apart. Four explorer-indexed mint events exactly reconcile the supply increases of two sampled Rayls tokens. A follow-up RPC experiment matched all four transaction hashes and block numbers, though historical receipts and logs were not retrieved.
 
-**Author** : Anzoro
+**Author:** Anzoro
 
 I wrote this for The Rail, the Rayls community program, where members earn points for their work.
 
@@ -35,7 +35,7 @@ Franklin Templeton publishes a [blockchain suitability framework][framework] tha
 
 I use those categories as a reference for this comparison, rather than assigning arbitrary performance scores. I did not run throughput benchmarks, measure network uptime or test legal enforceability.
 
-Three practical questions follow from the framework:
+What should an issuer check?
 
 - Who can issue, transfer, freeze or redeem the asset?
 - Which ledger records its ownership, and how is that ledger reconciled?
@@ -72,7 +72,7 @@ All five returned populated [EIP-1967 implementation slots][eip1967]. The five i
 
 [Inference] Matching the proxy code does not establish that the implementation, configuration or behavior is the same. Conversely, differences in implementation bytecode do not by themselves establish different financial rules. I did not identify the cause of those bytecode differences.
 
-The arithmetic total of the five reported supplies is 67,022,548.663774339276370428 BENJI. This is a sum of sampled contract readings, not a calculation of worldwide fund assets, reserves or unique circulating shares. It does not cover every network and the five blocks were not simultaneous. No transfer permission or liquidity conclusion follows from the supply table.
+The five reported supplies add up to 67,022,548.663774339276370428 BENJI. This is a sum of sampled contract readings, not a calculation of worldwide fund assets, reserves or unique circulating shares. It does not cover every network and the five blocks were not simultaneous. No transfer permission or liquidity conclusion follows from the supply table.
 
 ### Supporting contract modules
 
@@ -90,7 +90,7 @@ The same issuer directory lists seven supporting contract categories for each sa
 
 [Observed] All 35 addresses had deployed code. The block hash recheck passed on all five networks. Each network used one pinned block for this second experiment, separate from the earlier token supply snapshot.
 
-[Inference] Institutions issuing assets on a general-purpose blockchain may need a substantial contract architecture around the token itself. The seven categories are taken from the issuer's directory; code presence does not verify that a given module is wired to the fund contract or that its permissions are enforced correctly.
+[Inference] Issuing a token on a general-purpose blockchain may require several supporting contracts. The seven categories are taken from the issuer's directory; code presence does not verify that a given module is wired to the fund contract or that its permissions are enforced correctly.
 
 See the [module matrix](data/benji_modules_20261223T173036088900Z.csv), [JSON](data/benji_modules_20261223T173036088900Z.json) and [raw RPC capture](data/benji_modules_20261223T173036088900Z.rpc.jsonl).
 
@@ -125,7 +125,7 @@ The issuer identity of TKONE01 and TKONE02 and their relationship to TokenOne we
 
 Each number comes from the contract's reported total supply and decimal precision. The historical JSON records six decimals for NF01–NF03 and TKONE01, and 18 for PILAR-S01–S04 and TKONE02. The new snapshot matched those decimals and symbols.
 
-[Observed] All nine sampled addresses had deployed runtime code. Seven supplies were identical at the two snapshot blocks; two increased. The four PILAR contracts returned the same EIP-1967 implementation addresses as recorded in November. Their code sizes also matched the historical measurements. Matching code size is not byte-for-byte equality, and matching implementation addresses do not establish that permissions or configuration remained unchanged.
+[Observed] All nine sampled addresses had deployed runtime code. Between 19 November and 23 December 2026, seven of the nine sampled tokens reported unchanged supplies, while TKONE01 and TKONE02 reported increases. The four PILAR contracts returned the same EIP-1967 implementation addresses as recorded in November. Their code sizes also matched the historical measurements. Matching code size is not byte-for-byte equality, and matching implementation addresses do not establish that permissions or configuration remained unchanged.
 
 The November and December files are available in [historical snapshot](data/historical/snapshot_2026-11-19.json), [December snapshot](data/rayls_rwa_snapshot_20261223T174259654001Z.json), [comparison CSV](data/rayls_rwa_snapshot_20261223T174259654001Z.csv) and [December raw RPC capture](data/rayls_rwa_snapshot_20261223T174259654001Z.rpc.jsonl).
 
@@ -148,7 +148,7 @@ December supply - November supply = indexed mints - indexed burns
 
 The scan reached the historical block boundary for both tokens. For each, the indexed net mint amount matches the supply difference exactly.
 
-Four indexed mint events explain the aggregate change in these two sampled token supplies, within the scope of the explorer data. I did not establish the underlying transaction's off-chain business purpose or the value of the assets.
+Four indexed mint events explain the aggregate change in these two sampled token supplies, within the scope of the explorer data. I did not establish the off-chain business purpose of these transactions, the underlying assets or their value.
 
 The four transaction hashes and event indexes can be checked directly:
 
@@ -161,7 +161,7 @@ The four transaction hashes and event indexes can be checked directly:
 
 The arithmetic is reproducible from the [event CSV](data/rayls_rwa_flows_20261223T180256280716Z.csv), [flow summary](data/rayls_rwa_flows_20261223T180256280716Z.json) and [explorer response capture](data/rayls_rwa_flows_20261223T180256280716Z.explorer.jsonl).
 
-### Verifying the TKONE mint transactions through RPC
+### Verifying the TKONE mint transaction references through RPC
 
 [Observed, RPC] On 24 December 2026, I ran 26 RPC requests against Rayls mainnet (`https://mainnet-rpc.rayls.com/`) to cross-check the four explorer-indexed mint events. The endpoint returned chain ID 72957.
 
@@ -176,19 +176,17 @@ The arithmetic is reproducible from the [event CSV](data/rayls_rwa_flows_2026122
 | Historical `totalSupply()` via `eth_call` | 8 | State-pruning errors |
 | **Total** | **26** | |
 
-All four transaction hashes and their corresponding block numbers matched the explorer-indexed records. This confirms transaction retrieval through the tested RPC endpoint, but does not independently establish successful execution or the emission of mint events 
-
-TKONE01 at block 16657198 and TKONE02 at blocks 15442710, 14872680 and 14805611.
+The returned transaction hashes and block numbers matched the explorer-indexed records: block 16657198 for TKONE01 and blocks 15442710, 14872680 and 14805611 for TKONE02.
 
 The historical supply calls targeted the blocks immediately before and at each transaction block. All eight returned error code `-32603`, reporting pruned state. The cause of the unavailable receipts and empty log responses was not established.
 
-The transaction references are confirmed through RPC; successful execution and emitted mint events are not. The zero-residual reconciliation uses RPC-captured supply snapshots and explorer-indexed events. Empty log responses do not prove that the events did not occur.
+RPC retrieval confirms the transaction references, not successful execution or emitted mint events. The zero-residual reconciliation uses RPC-captured supply snapshots and explorer-indexed events. Empty log responses do not prove that the events did not occur.
 
 See the [verification script](scripts/rayls_rwa_verify.py), [results](data/rayls_rwa_verification_20261224T190053431290Z.json), [raw RPC responses](data/rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl) and [original receipt check](data/rayls_rwa_receipts_20261223T180720780479Z.json). The report includes SHA-256 fingerprints of the input CSV and raw RPC capture.
 
-[Inference] Historical data availability is a separate consideration for institutional issuers. The observed limitation applies to the tested endpoint and blocks, not necessarily to every Rayls node or data provider.
+[Inference] Institutional issuers should also check what historical data they can retrieve. The observed limitation applies to the tested endpoint and blocks, not necessarily to every Rayls node or data provider.
 
-[Inference] This is an example of the public audit trail that token issuance can provide. Supply snapshots and transfer events can be reconciled without access to an issuer's internal accounting system. They do not independently establish the recoverability, legal ownership or quality of the off-chain receivables.
+[Inference] The supply changes can be checked against publicly indexed transfer events without access to an issuer's internal accounting system. This does not establish whether the sampled TKONE tokens represent receivables or any other off-chain assets.
 
 ## 4. Where Rayls fits
 
@@ -204,7 +202,7 @@ See the [verification script](scripts/rayls_rwa_verify.py), [results](data/rayls
 
 Sources: [Rayls architecture][architecture], [Rayls Sovereign][sovereign], [Enygma Sovereign][enygma-sovereign], [Enygma Public][enygma-public].
 
-Public issuance of the NF debentures and the private-ledger architecture are separate propositions. I did not test their interoperability with one another, private settlement of those particular securities, or the application of Enygma to the sampled tokens.
+The NF debentures were issued publicly. Rayls also offers private ledgers. I did not test their interoperability with one another, private settlement of those particular securities, or the application of Enygma to the sampled tokens.
 
 For an issuer working with receivables, Rayls offers a documented public issuance example and an institutional architecture that can be assessed against its own privacy and settlement needs. Public asset issuance does not automatically require making every internal business record public. Where confidential public-chain payments are relevant, Enygma Public is a testnet pilot: shielded from the public, not from the auditor.
 
@@ -261,11 +259,11 @@ Historical data availability may change between runs. The archived results docum
 - The historical and follow-up Rayls readings are endpoints 34 days apart. Identical supply does not prove that no transactions occurred between them.
 - Standard `paused()` readings for the BENJI sample and `owner()` readings for the Rayls sample did not establish their respective pause or ownership states. No conclusion about their controls follows from those calls.
 - The explorer-based reconciliation is limited to the two sampled TKONE contracts and the specified block interval.
-- RPC transaction retrieval confirmed the four transaction references, not execution or emitted events. The historical data limitations described in Section 3 apply to the tested endpoint, not necessarily to every Rayls node.
+- RPC transaction retrieval matched four transaction hashes and block numbers, not execution or emitted events. The historical data limitations described in Section 3 apply to the tested endpoint, not necessarily to every Rayls node.
 - The verification experiment does not measure transaction throughput, execution latency, network reliability or the completeness of the explorer's historical index.
 - The research does not establish asset backing, redemption rights, legal enforceability, liquidity or market values. It does not evaluate returns or recommend investing in any token.
 
-A chain can provide public evidence of issuance without proving the underlying asset's quality. For institutions evaluating real-world assets, the contract permissions, ownership records, custody arrangements and settlement process deserve at least as much attention as the choice of blockchain.
+For each sampled TKONE contract, the indexed net mint amount exactly matches the recorded supply increase. The reconciliation does not establish who issued the tokens or what assets, if any, back them.
 
 ## Sources
 
