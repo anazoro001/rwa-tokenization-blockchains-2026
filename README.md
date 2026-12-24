@@ -1,10 +1,14 @@
-# What is the best blockchain for RWA tokenization in 2026?
+# What is the best blockchain for RWA tokenization in 2026? I examined 49 contract addresses
 
 There is no single best blockchain for real-world asset (RWA) tokenization in 2026: Ethereum and its scaling networks support public fund distribution, Stellar offers issuer-level asset controls, and Canton supports institutional settlement workflows. Rayls is an option for institutions that need EVM-compatible private ledgers alongside public asset issuance, with tokenized Brazilian credit already documented on its public chain.
 
 The choice depends on the asset, the rules governing its holders and the settlement process. To compare actual deployments rather than just network specifications, I checked 49 contract addresses across six blockchains, including two observations of nine Rayls tokens taken 34 days apart. Four explorer-indexed mint events exactly reconcile the supply increases of two sampled Rayls tokens. A follow-up RPC experiment matched all four transaction references, while identifying limitations in historical data retrieval.
 
-**Research observations**: 19 November–24 December 2026 (UTC).
+**Author** : Anzoro
+
+I wrote this for The Rail, the Rayls community program, where members earn points for their work.
+
+Research period: 19 November–24 December 2026 (UTC).
 
 ## 1. Which blockchain fits which RWA use case?
 
@@ -96,6 +100,8 @@ See the [module matrix](data/benji_modules_20261223T173036088900Z.csv), [JSON](d
 
 I had already recorded state for nine contracts on Rayls mainnet on 19 November. I repeated the reads using the same contract addresses on 23 December. The sample includes three NF tokens, four PILAR-labelled tokens and two TKONE-labelled tokens. The published R$35 million figure applies to NF01–NF03 as described by Rayls; it does not establish a valuation for the other six contracts.
 
+The issuer identity of TKONE01 and TKONE02 and their relationship to TokenOne were not established in this investigation.
+
 ### Rayls: supply comparison over 34 days
 
 [Observed] Both snapshots refer to chain ID 72957.
@@ -155,55 +161,32 @@ The four transaction hashes and event indexes can be checked directly:
 
 The arithmetic is reproducible from the [event CSV](data/rayls_rwa_flows_20261223T180256280716Z.csv), [flow summary](data/rayls_rwa_flows_20261223T180256280716Z.json) and [explorer response capture](data/rayls_rwa_flows_20261223T180256280716Z.explorer.jsonl).
 
-### Independent RPC cross-check
+### Verifying the TKONE mint transactions through RPC
 
-[Observed, RPC] On 24 December 2026, I tested five verification methods against the Rayls mainnet RPC endpoint (`https://mainnet-rpc.rayls.com/`) using the four explorer-indexed mint events.
+[Observed, RPC] On 24 December 2026, I ran 26 RPC requests against Rayls mainnet (`https://mainnet-rpc.rayls.com/`) to cross-check the four explorer-indexed mint events. The endpoint returned chain ID 72957.
 
-The endpoint returned chain ID 72957. All four transaction hashes and their recorded block references matched the RPC transaction records.
-
-| Token | Block | Transaction reference | Receipt | Direct logs | Historical state |
-|---|---:|---|---|---|---|
-| TKONE01 | 16657198 | Matched | Null | Empty | Pruned |
-| TKONE02 | 15442710 | Matched | Null | Empty | Pruned |
-| TKONE02 | 14872680 | Matched | Null | Empty | Pruned |
-| TKONE02 | 14805611 | Matched | Null | Empty | Pruned |
-
-The verification script made 26 RPC requests, including chain identification and a latest-block query.
-
-| RPC method | Requests | Observed result |
+| Verification method | Requests | Result |
 |---|---:|---|
 | `eth_chainId` | 1 | Chain ID 72957 |
-| `eth_blockNumber` | 1 | Latest-block query |
-| `eth_getTransactionByHash` | 4 | Four matching transaction references |
-| `eth_getTransactionReceipt` | 4 | Null results |
+| `eth_blockNumber` | 1 | Latest block retrieved |
+| `eth_getTransactionByHash` | 4 | Transaction hashes and block numbers matched (4/4) |
+| `eth_getTransactionReceipt` | 4 | Null responses |
 | `eth_getLogs` | 4 | Empty arrays |
 | `eth_getBlockReceipts` | 4 | Empty arrays |
 | Historical `totalSupply()` via `eth_call` | 8 | State-pruning errors |
+| **Total** | **26** | |
 
-The historical supply queries attempted to read each token's total supply immediately before and at its recorded transaction block. All eight calls returned JSON-RPC error code `-32603`, explicitly reporting pruned state.
+All four transaction hashes and their corresponding block numbers matched the explorer-indexed records. This confirms transaction retrieval through the tested RPC endpoint, but does not independently establish successful execution or the emission of mint events 
 
-These errors establish a historical state-access limitation at the tested endpoint. They do not establish the cause of the unavailable transaction receipts or empty event-log responses.
+TKONE01 at block 16657198 and TKONE02 at blocks 15442710, 14872680 and 14805611.
 
-The evidence supports three distinct findings:
+The historical supply calls targeted the blocks immediately before and at each transaction block. All eight returned error code `-32603`, reporting pruned state. The cause of the unavailable receipts and empty log responses was not established.
 
-- **State observations:** The November and December supply snapshots were captured through RPC.
-- **Transaction observations:** All four explorer-indexed transaction references were independently matched through RPC.
-- **Event observations:** The four mint events remain explorer-indexed. Their aggregate amounts exactly reconcile the recorded supply changes.
+The transaction references are confirmed through RPC; successful execution and emitted mint events are not. The zero-residual reconciliation uses RPC-captured supply snapshots and explorer-indexed events. Empty log responses do not prove that the events did not occur.
 
-Transaction retrieval does not establish successful execution or independently confirm the emitted mint events. Empty log responses do not establish that the events never occurred.
+See the [verification script](scripts/rayls_rwa_verify.py), [results](data/rayls_rwa_verification_20261224T190053431290Z.json), [raw RPC responses](data/rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl) and [original receipt check](data/rayls_rwa_receipts_20261223T180720780479Z.json). The report includes SHA-256 fingerprints of the input CSV and raw RPC capture.
 
-The reconciliation therefore combines RPC-captured supply snapshots with explorer-indexed transfer events, supported by an additional RPC transaction-reference check.
-
-The verification script, structured results and original RPC responses are available below:
-
-- [Verification script](scripts/rayls_rwa_verify.py)
-- [Verification results](data/rayls_rwa_verification_20261224T190053431290Z.json)
-- [Raw RPC capture](data/rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl)
-- [Original receipt confirmation attempt](data/rayls_rwa_receipts_20261223T180720780479Z.json)
-
-The structured verification report records SHA-256 fingerprints of the input event CSV and raw RPC capture, allowing the archived evidence to be checked for subsequent changes.
-
-[Inference] Historical data availability deserves separate consideration when evaluating institutional blockchain infrastructure. An endpoint may expose transaction records while restricting access to historical execution data or contract state. The observed limitation applies to the tested endpoint and blocks, not necessarily to every Rayls node or data provider.
+[Inference] Historical data availability is a separate consideration for institutional issuers. The observed limitation applies to the tested endpoint and blocks, not necessarily to every Rayls node or data provider.
 
 [Inference] This is an example of the public audit trail that token issuance can provide. Supply snapshots and transfer events can be reconciled without access to an issuer's internal accounting system. They do not independently establish the recoverability, legal ownership or quality of the off-chain receivables.
 
@@ -250,7 +233,7 @@ The first three commands collect new block-pinned observations; their outputs wi
 
 If repeating the full experiment with a new snapshot, use the corresponding newly generated filenames.
 
-The independent verification script accepts an optional `--rpc` argument for testing another Rayls mainnet endpoint. It checks the chain ID before processing the events and distinguishes matching records, mismatches, null responses, empty results, RPC errors and state-pruning errors.
+The RPC verification script accepts an optional `--rpc` argument for testing another Rayls mainnet endpoint. It checks the chain ID before processing the events and distinguishes matching records, mismatches, null responses, empty results, RPC errors and state-pruning errors.
 
 The script generates two timestamped files:
 
@@ -269,7 +252,7 @@ Historical data availability may change between runs. The archived results docum
 | Rayls follow-up | [rayls_rwa_snapshot.py](scripts/rayls_rwa_snapshot.py) | [JSON](data/rayls_rwa_snapshot_20261223T174259654001Z.json), [CSV](data/rayls_rwa_snapshot_20261223T174259654001Z.csv), [RPC JSONL](data/rayls_rwa_snapshot_20261223T174259654001Z.rpc.jsonl) |
 | Transfer reconciliation | [rayls_rwa_flows.py](scripts/rayls_rwa_flows.py) | [JSON](data/rayls_rwa_flows_20261223T180256280716Z.json), [CSV](data/rayls_rwa_flows_20261223T180256280716Z.csv), [explorer JSONL](data/rayls_rwa_flows_20261223T180256280716Z.explorer.jsonl) |
 | Receipt confirmation attempt | [rayls_rwa_receipts.py](scripts/rayls_rwa_receipts.py) | [JSON](data/rayls_rwa_receipts_20261223T180720780479Z.json) |
-| Independent RPC cross-check | [rayls_rwa_verify.py](scripts/rayls_rwa_verify.py) | [JSON](data/rayls_rwa_verification_20261224T190053431290Z.json), [RPC JSONL](data/rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl) |
+| RPC transaction cross-check | [rayls_rwa_verify.py](scripts/rayls_rwa_verify.py) | [JSON](data/rayls_rwa_verification_20261224T190053431290Z.json), [RPC JSONL](data/rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl) |
 
 ## 6. What the research establishes and what it does not
 
@@ -278,9 +261,7 @@ Historical data availability may change between runs. The archived results docum
 - The historical and follow-up Rayls readings are endpoints 34 days apart. Identical supply does not prove that no transactions occurred between them.
 - Standard `paused()` readings for the BENJI sample and `owner()` readings for the Rayls sample did not establish their respective pause or ownership states. No conclusion about their controls follows from those calls.
 - The explorer-based reconciliation is limited to the two sampled TKONE contracts and the specified block interval.
-- All four explorer-indexed transaction references matched RPC records. Successful execution and emitted mint events were not independently confirmed.
-- Individual receipt requests returned null, while direct event-log and block-receipt queries returned empty arrays. Eight historical state queries returned explicit pruning errors.
-- The historical data limitation was observed at one public RPC endpoint. It does not establish the retention policies or historical data capabilities of every Rayls node.
+- RPC transaction retrieval confirmed the four transaction references, not execution or emitted events. The historical data limitations described in Section 3 apply to the tested endpoint, not necessarily to every Rayls node.
 - The verification experiment does not measure transaction throughput, execution latency, network reliability or the completeness of the explorer's historical index.
 - The research does not establish asset backing, redemption rights, legal enforceability, liquidity or market values. It does not evaluate returns or recommend investing in any token.
 
