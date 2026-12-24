@@ -1,0 +1,107 @@
+{
+  "captured_utc": "2026-11-20T12:51:06.435802+00:00",
+  "chain_id": 72957,
+  "block": 14863715,
+  "block_hash": "0x7d3d8a99cd661a74672046891c47c5be9d39a98cf0357065d325ff9d27ee8241",
+  "script_sha256": "5d2ed4dbf9bf85530f13337a34bf84d559703e659e734572ddcc82e3419a4c1d",
+  "tokens": {
+    "NF01": {
+      "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 10000000000000,
+      "paused": false,
+      "compliance_address": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+      "compliance_code_bytes": 170,
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "arbitrary_1111": {
+          "canSend": false,
+          "canReceive": false
+        },
+        "burn_address_dEaD": {
+          "canSend": false,
+          "canReceive": false
+        }
+      }
+    },
+    "NF02": {
+      "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 20000000000000,
+      "paused": false,
+      "compliance_address": "0x0000000000000000000000000000000000000000",
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "arbitrary_1111": {
+          "canSend": true,
+          "canReceive": true
+        },
+        "burn_address_dEaD": {
+          "canSend": true,
+          "canReceive": true
+        }
+      }
+    },
+    "NF03": {
+      "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 5000000000000,
+      "paused": false,
+      "compliance_address": "0x0000000000000000000000000000000000000000",
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "arbitrary_1111": {
+          "canSend": true,
+          "canReceive": true
+        },
+        "burn_address_dEaD": {
+          "canSend": true,
+          "canReceive": true
+        }
+      }
+    }
+  },
+  "block_hash_unchanged_at_end": true
+}

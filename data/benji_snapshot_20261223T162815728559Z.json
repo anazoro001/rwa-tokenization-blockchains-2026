@@ -1,0 +1,183 @@
+{
+  "source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+  "started_at_utc": "2026-12-23T16:28:15.729557+00:00",
+  "script_sha256": "4da685ce3b7bcc42d03530f3c9f6898768ff51a9da6437d4cb82fb7b296ee1e0",
+  "networks": [
+    {
+      "network": "ethereum",
+      "rpc": "https://ethereum-rpc.publicnode.com",
+      "expected_chain_id": 1,
+      "contract": "0x3DDc84940Ab509C11B20B76B466933f40b750dc9",
+      "official_source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+      "retrieved_at_utc": "2026-12-23T16:28:15.731557+00:00",
+      "errors": {
+        "paused": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+      },
+      "reads": {
+        "runtime_code": {
+          "code_bytes": 708,
+          "sha256_runtime_bytecode": "65f9db61df14109ff165eb5b6ba869b3cd2194b5d536bfed7ca77524e8aefe59"
+        },
+        "name": "Franklin OnChain U.S. Government Money Fund",
+        "symbol": "BENJI",
+        "decimals": 18,
+        "totalSupply": "16160153571792163984715856",
+        "eip1967_implementation_slot": "0x00000000000000000000000020ca56f1215c3376b25bba1f2f9d3701c5def4c5",
+        "implementation_code": {
+          "code_bytes": 22122,
+          "sha256_runtime_bytecode": "692221d9e3676649ea400801b26522b5a6b7085d26c37d5c90916c11eb6f6a59"
+        },
+        "block_recheck": "0x63737fce2c14977c12dd488c371d00d0cd1f43ffc4c5c4c0783066b788fd7095"
+      },
+      "chain_id": 1,
+      "block_number": 26694278,
+      "block_hash": "0x63737fce2c14977c12dd488c371d00d0cd1f43ffc4c5c4c0783066b788fd7095",
+      "block_timestamp_utc": "2026-12-23T16:28:11+00:00",
+      "total_supply_display": "16160153.571792163984715856",
+      "implementation_address": "0x20ca56f1215c3376b25bba1f2f9d3701c5def4c5",
+      "block_hash_unchanged": true,
+      "symbol_is_benji": true
+    },
+    {
+      "network": "polygon",
+      "rpc": "https://polygon-bor-rpc.publicnode.com",
+      "expected_chain_id": 137,
+      "contract": "0x408A634B8a8f0dE729B48574a3a7Ec3fE820B00A",
+      "official_source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+      "retrieved_at_utc": "2026-12-23T16:28:20.751572+00:00",
+      "errors": {
+        "paused": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+      },
+      "reads": {
+        "runtime_code": {
+          "code_bytes": 680,
+          "sha256_runtime_bytecode": "3cc5e539eb61133fec38655ae3f55d8e1f944fce2cbc02e151972cf9c9880545"
+        },
+        "name": "Franklin OnChain U.S. Government Money Fund",
+        "symbol": "BENJI",
+        "decimals": 18,
+        "totalSupply": "5433747096068054665154",
+        "eip1967_implementation_slot": "0x000000000000000000000000c1df95cf7f96f020f511f2f03fbf6cc18f8464b2",
+        "implementation_code": {
+          "code_bytes": 21409,
+          "sha256_runtime_bytecode": "57331b92dad866830c2ac2ae32319ebd6c37cb98bb6778eb313a206616f441f9"
+        },
+        "block_recheck": "0xa63921ad8dcae49175e9e39935095d732f1148dcad65bb8c071ac24b098a2605"
+      },
+      "chain_id": 137,
+      "block_number": 99558516,
+      "block_hash": "0xa63921ad8dcae49175e9e39935095d732f1148dcad65bb8c071ac24b098a2605",
+      "block_timestamp_utc": "2026-12-23T16:28:20+00:00",
+      "total_supply_display": "5433.747096068054665154",
+      "implementation_address": "0xc1df95cf7f96f020f511f2f03fbf6cc18f8464b2",
+      "block_hash_unchanged": true,
+      "symbol_is_benji": true
+    },
+    {
+      "network": "avalanche",
+      "rpc": "https://api.avax.network/ext/bc/C/rpc",
+      "expected_chain_id": 43114,
+      "contract": "0xE08b4c1005603427420e64252a8b120cacE4D122",
+      "official_source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+      "retrieved_at_utc": "2026-12-23T16:28:24.232031+00:00",
+      "errors": {
+        "paused": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+      },
+      "reads": {
+        "runtime_code": {
+          "code_bytes": 708,
+          "sha256_runtime_bytecode": "65f9db61df14109ff165eb5b6ba869b3cd2194b5d536bfed7ca77524e8aefe59"
+        },
+        "name": "Franklin OnChain U.S. Government Money Fund",
+        "symbol": "BENJI",
+        "decimals": 18,
+        "totalSupply": "2128099908756651646962406",
+        "eip1967_implementation_slot": "0x0000000000000000000000005c118e6a0bd2de0af66655806e3001727c13d105",
+        "implementation_code": {
+          "code_bytes": 21409,
+          "sha256_runtime_bytecode": "e1260d9e0dd2628a1437d15f8716e70ee3fa96f2ead13116c2c3ea488a410045"
+        },
+        "block_recheck": "0xb162551952c6ee480441c6f6eaea482d82dcd59649a5e61b1c8c9c6fb86b5244"
+      },
+      "chain_id": 43114,
+      "block_number": 103903479,
+      "block_hash": "0xb162551952c6ee480441c6f6eaea482d82dcd59649a5e61b1c8c9c6fb86b5244",
+      "block_timestamp_utc": "2026-12-23T16:28:24+00:00",
+      "total_supply_display": "2128099.908756651646962406",
+      "implementation_address": "0x5c118e6a0bd2de0af66655806e3001727c13d105",
+      "block_hash_unchanged": true,
+      "symbol_is_benji": true
+    },
+    {
+      "network": "base",
+      "rpc": "https://mainnet.base.org",
+      "expected_chain_id": 8453,
+      "contract": "0x60CfC2b186a4CF647486e42c42B11cC6D571d1E4",
+      "official_source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+      "retrieved_at_utc": "2026-12-23T16:28:27.920627+00:00",
+      "errors": {
+        "paused": "{'code': 3, 'message': 'execution reverted'}"
+      },
+      "reads": {
+        "runtime_code": {
+          "code_bytes": 708,
+          "sha256_runtime_bytecode": "65f9db61df14109ff165eb5b6ba869b3cd2194b5d536bfed7ca77524e8aefe59"
+        },
+        "name": "Franklin OnChain U.S. Government Money Fund",
+        "symbol": "BENJI",
+        "decimals": 18,
+        "totalSupply": "27783308892443335271893120",
+        "eip1967_implementation_slot": "0x000000000000000000000000ab12adb95bbbb71007669cde208a0b1f89d1a101",
+        "implementation_code": {
+          "code_bytes": 21409,
+          "sha256_runtime_bytecode": "06dabe04bd4643f79d9868138dc9c3c05a360903f47e93f71baad538875d3d98"
+        },
+        "block_recheck": "0x973d9c03381cbc82212d436834d8fca52ddc4f9d37c47c4068cb1aea0207079f"
+      },
+      "chain_id": 8453,
+      "block_number": 74264668,
+      "block_hash": "0x973d9c03381cbc82212d436834d8fca52ddc4f9d37c47c4068cb1aea0207079f",
+      "block_timestamp_utc": "2026-12-23T16:28:29+00:00",
+      "total_supply_display": "27783308.892443335271893120",
+      "implementation_address": "0xab12adb95bbbb71007669cde208a0b1f89d1a101",
+      "block_hash_unchanged": true,
+      "symbol_is_benji": true
+    },
+    {
+      "network": "arbitrum",
+      "rpc": "https://arb1.arbitrum.io/rpc",
+      "expected_chain_id": 42161,
+      "contract": "0xB9e4765BCE2609bC1949592059B17Ea72fEe6C6A",
+      "official_source": "https://digitalassets.franklintempleton.com/benji/benji-contracts/",
+      "retrieved_at_utc": "2026-12-23T16:28:31.912226+00:00",
+      "errors": {
+        "paused": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+      },
+      "reads": {
+        "runtime_code": {
+          "code_bytes": 680,
+          "sha256_runtime_bytecode": "3cc5e539eb61133fec38655ae3f55d8e1f944fce2cbc02e151972cf9c9880545"
+        },
+        "name": "Franklin OnChain U.S. Government Money Fund",
+        "symbol": "BENJI",
+        "decimals": 18,
+        "totalSupply": "20945552543686120318133892",
+        "eip1967_implementation_slot": "0x000000000000000000000000956a399818c7cbabbd0b868a60f61ec9027136cd",
+        "implementation_code": {
+          "code_bytes": 21409,
+          "sha256_runtime_bytecode": "25e1289b0294efccec33fb76e5471589b46aeecef3f48bb65cedfbc923179fe2"
+        },
+        "block_recheck": "0xdc4b62f00f40d84e831d9052aa5e182953d3852d829e66da266d3ec0f3cad096"
+      },
+      "chain_id": 42161,
+      "block_number": 536027317,
+      "block_hash": "0xdc4b62f00f40d84e831d9052aa5e182953d3852d829e66da266d3ec0f3cad096",
+      "block_timestamp_utc": "2026-12-23T16:28:32+00:00",
+      "total_supply_display": "20945552.543686120318133892",
+      "implementation_address": "0x956a399818c7cbabbd0b868a60f61ec9027136cd",
+      "block_hash_unchanged": true,
+      "symbol_is_benji": true
+    }
+  ],
+  "finished_at_utc": "2026-12-23T16:28:36.519071+00:00"
+}

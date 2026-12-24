@@ -1,0 +1,179 @@
+{
+  "captured_utc": "2026-11-19T15:07:26.418206+00:00",
+  "rpc_host": "mainnet-rpc.rayls.com",
+  "chain_id": 72957,
+  "block": 14805512,
+  "block_hash": "0x839cb4cedb9065321b22faf147df1cfc4ecf803a463af8f6365c8071cd0b3d7b",
+  "block_time_utc": "2026-11-19T15:07:25+00:00",
+  "script_sha256": "0ea1f5b04da9809a78316325712b161c5eada01860d298ba14b584c29e3ffbc1",
+  "python": "3.10.2",
+  "tokens": {
+    "NF01": {
+      "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+      "has_code": true,
+      "code_bytes": 7395,
+      "name": "NF01",
+      "symbol": "NF01",
+      "owner": null,
+      "decimals": 6,
+      "total_supply_raw": 10000000000000,
+      "eip1967_implementation": null,
+      "eip1967_admin": null,
+      "total_supply": "10000000",
+      "explorer_symbol": "NF01",
+      "symbol_matches_explorer": true
+    },
+    "NF02": {
+      "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+      "has_code": true,
+      "code_bytes": 7395,
+      "name": "NF02",
+      "symbol": "NF02",
+      "owner": null,
+      "decimals": 6,
+      "total_supply_raw": 20000000000000,
+      "eip1967_implementation": null,
+      "eip1967_admin": null,
+      "total_supply": "20000000",
+      "explorer_symbol": "NF02",
+      "symbol_matches_explorer": true
+    },
+    "NF03": {
+      "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+      "has_code": true,
+      "code_bytes": 7395,
+      "name": "NF03",
+      "symbol": "NF03",
+      "owner": null,
+      "decimals": 6,
+      "total_supply_raw": 5000000000000,
+      "eip1967_implementation": null,
+      "eip1967_admin": null,
+      "total_supply": "5000000",
+      "explorer_symbol": "NF03",
+      "symbol_matches_explorer": true
+    },
+    "PILAR-S01": {
+      "address": "0xe5329F8ccFEfdaAcB8D007C77Dd07173aC0dB8D3",
+      "has_code": true,
+      "code_bytes": 130,
+      "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 1\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+      "symbol": "1-DEB-PILAR-S01",
+      "owner": null,
+      "decimals": 18,
+      "total_supply_raw": 5000000000000000000000,
+      "eip1967_implementation": "0x29618bdb43bf1bb9ac9eebcd4628c2cc0552f7b8",
+      "eip1967_admin": null,
+      "total_supply": "5000",
+      "explorer_symbol": "1-DEB-PILAR-S01",
+      "symbol_matches_explorer": true
+    },
+    "PILAR-S02": {
+      "address": "0x7F955117298C506601218C35A87750596E8c28EE",
+      "has_code": true,
+      "code_bytes": 130,
+      "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 2\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+      "symbol": "1-DEB-PILAR-S02",
+      "owner": null,
+      "decimals": 18,
+      "total_supply_raw": 25000000000000000000000,
+      "eip1967_implementation": "0xad9e0116452d99ab1106720fe6df8f518fcb8826",
+      "eip1967_admin": null,
+      "total_supply": "25000",
+      "explorer_symbol": "1-DEB-PILAR-S02",
+      "symbol_matches_explorer": true
+    },
+    "PILAR-S03": {
+      "address": "0x863f28d752e5aB8EbCC58477f7c2BaA59508e810",
+      "has_code": true,
+      "code_bytes": 130,
+      "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 3\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+      "symbol": "1-DEB-PILAR-S03",
+      "owner": null,
+      "decimals": 18,
+      "total_supply_raw": 10000000000000000000000,
+      "eip1967_implementation": "0x4bbfac91c97ac51f34e0df9f14d042177d578580",
+      "eip1967_admin": null,
+      "total_supply": "10000",
+      "explorer_symbol": "1-DEB-PILAR-S03",
+      "symbol_matches_explorer": true
+    },
+    "PILAR-S04": {
+      "address": "0x96c4fD126c6f21349a7cB393A14F7D6e62317cfe",
+      "has_code": true,
+      "code_bytes": 130,
+      "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 4\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+      "symbol": "1-DEB-PILAR-S04",
+      "owner": null,
+      "decimals": 18,
+      "total_supply_raw": 10000000000000000000000,
+      "eip1967_implementation": "0x59313234fc90dcbe418e3a5513579d9f18609741",
+      "eip1967_admin": null,
+      "total_supply": "10000",
+      "explorer_symbol": "1-DEB-PILAR-S04",
+      "symbol_matches_explorer": true
+    },
+    "TKONE01": {
+      "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+      "has_code": true,
+      "code_bytes": 11565,
+      "name": "TokenOne TIDC",
+      "symbol": "TKONE01",
+      "owner": null,
+      "decimals": 6,
+      "total_supply_raw": 166312028806,
+      "eip1967_implementation": null,
+      "eip1967_admin": null,
+      "total_supply": "166312.028806",
+      "explorer_symbol": "TKONE01",
+      "symbol_matches_explorer": true
+    },
+    "TKONE02": {
+      "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+      "has_code": true,
+      "code_bytes": 11565,
+      "name": "TokenOne TIDC02",
+      "symbol": "TKONE02",
+      "owner": null,
+      "decimals": 18,
+      "total_supply_raw": 20980937735666654386,
+      "eip1967_implementation": null,
+      "eip1967_admin": null,
+      "total_supply": "20.980937735666654386",
+      "explorer_symbol": "TKONE02",
+      "symbol_matches_explorer": true
+    }
+  },
+  "groups": {
+    "NF01-03": {
+      "total_tokens": "35000000",
+      "implied_BRL_per_token_if_equals_R$35M": "1.000000"
+    },
+    "PILAR-S01-04": {
+      "total_tokens": "50000",
+      "implied_BRL_per_token_if_equals_R$35M": "700.000000"
+    },
+    "TKONE01-02": {
+      "total_tokens": "166333.009743735666654386",
+      "implied_BRL_per_token_if_equals_R$35M": "210.421251"
+    }
+  },
+  "controls": {
+    "no_code_address": {
+      "expect": "has_code False and total_supply None (NO DATA, not 0)",
+      "pass": true
+    },
+    "unknown_selector": {
+      "expect": "revert or empty (None / 0x)",
+      "pass": true
+    },
+    "block_hash_stable": {
+      "expect": "pinned block hash unchanged at end (no reorg)",
+      "pass": true
+    }
+  },
+  "balances": [],
+  "mints": [],
+  "reconciliation": {},
+  "block_hash_unchanged_at_end": true
+}

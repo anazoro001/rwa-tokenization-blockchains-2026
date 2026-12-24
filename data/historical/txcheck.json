@@ -1,0 +1,40 @@
+{
+  "captured_utc": "2026-11-21T14:55:37.985945+00:00",
+  "txs": [
+    {
+      "tx": "0xa27fa8c88dfe609b302afc55aa5c36e5cff242a91f859a1388b27251c8b45684",
+      "error": "tx found=True receipt found=False",
+      "to": "0x6a05c0a11aae5366f0a2520695b516ff6372f26c",
+      "from": "0x14f918b1739e325ef588b725f1ee63c6215db335",
+      "block": 13899567,
+      "input_selector": "0x40c10f19",
+      "block_time_utc": "2026-11-05T12:53:01+00:00",
+      "mint_recipient": "0x8b6878e92fc08c89fbd7e36388492de839feedfd",
+      "mint_amount_raw": 5000000000000
+    },
+    {
+      "tx": "0x6299688efdda42f10e7ea7a446b593f27180f4039f3b40860a39a88fe404db27",
+      "error": "tx found=True receipt found=False",
+      "to": "0x36f480c489f4cf6aacf91c7605504a840060e376",
+      "from": "0x14f918b1739e325ef588b725f1ee63c6215db335",
+      "block": 12229473,
+      "input_selector": "0x40c10f19",
+      "block_time_utc": "2026-10-10T13:32:30+00:00",
+      "mint_recipient": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+      "mint_amount_raw": 10000000000000
+    },
+    {
+      "tx": "0x30c401548bbea62778acfbb59d969663bf58ab2146a34f5189c2326eb0ed2cc3",
+      "error": "tx found=True receipt found=False",
+      "to": "0x424cdecec00bfe64be85f2d53a3e49ee28d05f05",
+      "from": "0x14f918b1739e325ef588b725f1ee63c6215db335",
+      "block": 13899500,
+      "input_selector": "0x40c10f19",
+      "block_time_utc": "2026-11-05T12:51:31+00:00",
+      "mint_recipient": "0x9b170c46e8f8b9e7706abca1045828de45619e10",
+      "mint_amount_raw": 20000000000000
+    }
+  ],
+  "chain_id": 72957,
+  "head_block": 14933726
+}

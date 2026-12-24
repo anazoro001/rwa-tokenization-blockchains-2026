@@ -1,0 +1,137 @@
+{
+  "retrieved_at_utc": "2026-12-23T18:07:20.780479+00:00",
+  "source": "https://mainnet-rpc.rayls.com/",
+  "events_file": "rayls_rwa_flows_20261223T180256280716Z.csv",
+  "events_file_sha256": "cac5620ed38a2e6b904cd8c3afb0d366e6d64412fd5de073237b4b8050a5b539",
+  "rpc_responses": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_chainId",
+        "params": []
+      },
+      "utc": "2026-12-23T18:07:20.781464+00:00",
+      "http_status": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x11cfd"
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x1539d539023a44dc075ec99a2ad96a0933527732459cd5e3f13a079fc4d48d1c"
+        ]
+      },
+      "utc": "2026-12-23T18:07:21.573784+00:00",
+      "http_status": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": null
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xaa7f7a4c68f759f5a1c28193ea0496997abf1c15ac124c4744059d1f5a28281b"
+        ]
+      },
+      "utc": "2026-12-23T18:07:21.765220+00:00",
+      "http_status": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": null
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x9fa381885cad8fcfee3c75d496d241d40f40c5750079ac2187cace7941de92a3"
+        ]
+      },
+      "utc": "2026-12-23T18:07:21.956209+00:00",
+      "http_status": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": null
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xa349152ea4bb48f665c0e4ecab727e447ea4e3fe7c1c4f078eb6e757058df63f"
+        ]
+      },
+      "utc": "2026-12-23T18:07:22.367811+00:00",
+      "http_status": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": null
+      }
+    }
+  ],
+  "events": [
+    {
+      "token": "TKONE01",
+      "tx": "0x1539d539023a44dc075ec99a2ad96a0933527732459cd5e3f13a079fc4d48d1c",
+      "block": "16657198",
+      "log_index": "1",
+      "amount": "1936.447921",
+      "status": "receipt_unavailable",
+      "checks": {}
+    },
+    {
+      "token": "TKONE02",
+      "tx": "0xaa7f7a4c68f759f5a1c28193ea0496997abf1c15ac124c4744059d1f5a28281b",
+      "block": "15442710",
+      "log_index": "5",
+      "amount": "4.963012533016294006",
+      "status": "receipt_unavailable",
+      "checks": {}
+    },
+    {
+      "token": "TKONE02",
+      "tx": "0x9fa381885cad8fcfee3c75d496d241d40f40c5750079ac2187cace7941de92a3",
+      "block": "14872680",
+      "log_index": "5",
+      "amount": "154775.795661597631231652",
+      "status": "receipt_unavailable",
+      "checks": {}
+    },
+    {
+      "token": "TKONE02",
+      "tx": "0xa349152ea4bb48f665c0e4ecab727e447ea4e3fe7c1c4f078eb6e757058df63f",
+      "block": "14805611",
+      "log_index": "5",
+      "amount": "99558.357787552418241739",
+      "status": "receipt_unavailable",
+      "checks": {}
+    }
+  ],
+  "chain_id": 72957,
+  "summary": {
+    "expected_events": 4,
+    "matched": 0,
+    "mismatch": 0,
+    "receipt_unavailable": 4,
+    "rpc_or_decode_error": 0
+  }
+}

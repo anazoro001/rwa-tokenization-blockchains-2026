@@ -1,0 +1,191 @@
+{
+  "captured_utc": "2026-11-21T08:46:37.496605+00:00",
+  "chain_id": 72957,
+  "block": 14917223,
+  "block_hash": "0x2039b3bfe987f389024601fff29ceac693ceda465b1f0db956310d978104322e",
+  "script_sha256": "4694a747fb83112856efcebff445a8733dd4fa42128e6e1c6ea5109cd9b9e837",
+  "tokens": {
+    "NF01": {
+      "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 10000000000000,
+      "paused": false,
+      "compliance_address": "0x7aa92401df4c0f52e744bb5c9d96caf5ab07d026",
+      "compliance_code_bytes": 170,
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "warning": "totalSupply > 0 but NO mint log was found: this RPC probably does not serve historical logs for the scanned range. Do NOT read 'logs ever emitted: 0' as 'no events'.",
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10": {
+          "balanceOf": 10000000000000,
+          "balance_from_logs": null,
+          "availableBalance": 10000000000000,
+          "canSend": true,
+          "canReceive": true
+        },
+        "arbitrary_1111": {
+          "canSend": false,
+          "canReceive": false,
+          "canTransfer(holder->probe, 1 raw unit)": false
+        },
+        "burn_address_dEaD": {
+          "canSend": false,
+          "canReceive": false,
+          "canTransfer(holder->probe, 1 raw unit)": false
+        }
+      },
+      "simulated_transfers": {
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> arbitrary_1111": {
+          "ok": false,
+          "revert_selector": "0x0522e404",
+          "revert_error": "CannotTransfer(address,address,uint256,uint256)",
+          "error_text": "{'code': 3, 'message': 'execution reverted', 'data': '0x0522e4040000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e100000000000000000000000001111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> burn_address_dEaD": {
+          "ok": false,
+          "revert_selector": "0x0522e404",
+          "revert_error": "CannotTransfer(address,address,uint256,uint256)",
+          "error_text": "{'code': 3, 'message': 'execution reverted', 'data': '0x0522e4040000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e10000000000000000000000000000000000000000000000000000000000000dead000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> arbitrary_2222": {
+          "ok": false,
+          "revert_selector": "0x0522e404",
+          "revert_error": "CannotTransfer(address,address,uint256,uint256)",
+          "error_text": "{'code': 3, 'message': 'execution reverted', 'data': '0x0522e4040000000000000000000000009b170c46e8f8b9e7706abca1045828de45619e100000000000000000000000002222222222222222222222222222222222222222000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    },
+    "NF02": {
+      "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 20000000000000,
+      "paused": false,
+      "compliance_address": "0x0000000000000000000000000000000000000000",
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "warning": "totalSupply > 0 but NO mint log was found: this RPC probably does not serve historical logs for the scanned range. Do NOT read 'logs ever emitted: 0' as 'no events'.",
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10": {
+          "balanceOf": 20000000000000,
+          "balance_from_logs": null,
+          "availableBalance": 20000000000000,
+          "canSend": true,
+          "canReceive": true
+        },
+        "arbitrary_1111": {
+          "canSend": true,
+          "canReceive": true,
+          "canTransfer(holder->probe, 1 raw unit)": true
+        },
+        "burn_address_dEaD": {
+          "canSend": true,
+          "canReceive": true,
+          "canTransfer(holder->probe, 1 raw unit)": true
+        }
+      },
+      "simulated_transfers": {
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> arbitrary_1111": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        },
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> burn_address_dEaD": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        },
+        "holder 0x9b170c46e8f8b9e7706abca1045828de45619e10 -> arbitrary_2222": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        }
+      }
+    },
+    "NF03": {
+      "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+      "log_count": 0,
+      "event_counts": {},
+      "timeline": [],
+      "decimals": 6,
+      "total_supply_raw": 5000000000000,
+      "paused": false,
+      "compliance_address": "0x0000000000000000000000000000000000000000",
+      "reconciliation": {
+        "minted_raw": 0,
+        "burned_raw": 0,
+        "net_raw": 0,
+        "matches_totalSupply": false,
+        "negative_balances": 0,
+        "holders_from_logs": 0,
+        "explorer_holders_2026-11-17": 1,
+        "holders": []
+      },
+      "warning": "totalSupply > 0 but NO mint log was found: this RPC probably does not serve historical logs for the scanned range. Do NOT read 'logs ever emitted: 0' as 'no events'.",
+      "role_holders": {},
+      "hasRole_checks": [],
+      "probes": {
+        "holder 0x8b6878e92fc08c89fbd7e36388492de839feedfd": {
+          "balanceOf": 5000000000000,
+          "balance_from_logs": null,
+          "availableBalance": 5000000000000,
+          "canSend": true,
+          "canReceive": true
+        },
+        "arbitrary_1111": {
+          "canSend": true,
+          "canReceive": true,
+          "canTransfer(holder->probe, 1 raw unit)": true
+        },
+        "burn_address_dEaD": {
+          "canSend": true,
+          "canReceive": true,
+          "canTransfer(holder->probe, 1 raw unit)": true
+        }
+      },
+      "simulated_transfers": {
+        "holder 0x8b6878e92fc08c89fbd7e36388492de839feedfd -> arbitrary_1111": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        },
+        "holder 0x8b6878e92fc08c89fbd7e36388492de839feedfd -> burn_address_dEaD": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        },
+        "holder 0x8b6878e92fc08c89fbd7e36388492de839feedfd -> arbitrary_2222": {
+          "ok": true,
+          "returned": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "returned_true": true
+        }
+      }
+    }
+  },
+  "block_hash_unchanged_at_end": true
+}
