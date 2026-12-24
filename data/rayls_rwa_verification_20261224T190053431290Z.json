@@ -1,0 +1,179 @@
+{
+  "started_at_utc": "2026-12-24T19:00:53.431290+00:00",
+  "rpc_endpoint": "https://mainnet-rpc.rayls.com/",
+  "expected_chain_id": 72957,
+  "events_file": "rayls_rwa_flows_20261223T180256280716Z.csv",
+  "events_file_sha256": "cac5620ed38a2e6b904cd8c3afb0d366e6d64412fd5de073237b4b8050a5b539",
+  "raw_rpc_capture": "rayls_rwa_verification_20261224T190053431290Z.rpc.jsonl",
+  "expected_events": 4,
+  "events": [
+    {
+      "token": "TKONE01",
+      "kind": "mint",
+      "transaction_hash": "0x1539d539023a44dc075ec99a2ad96a0933527732459cd5e3f13a079fc4d48d1c",
+      "block": 16657198,
+      "log_index": 1,
+      "amount_raw": "1936447921",
+      "transaction": {
+        "status": "matched",
+        "checks": {
+          "transaction_hash": true,
+          "block_number": true,
+          "block_hash": true,
+          "chain_id": true
+        },
+        "block_hash": "0xb5e613231ae7465945b927f65c1f69a9200c69fce616048c28fb510aa0a97efb",
+        "transaction_index": "0x0"
+      },
+      "receipt": {
+        "status": "null_result"
+      },
+      "direct_logs": {
+        "status": "empty_result"
+      },
+      "block_receipts": {
+        "status": "empty_result"
+      },
+      "historical_state": {
+        "before_status": "state_pruned",
+        "after_status": "state_pruned",
+        "status": "state_pruned"
+      }
+    },
+    {
+      "token": "TKONE02",
+      "kind": "mint",
+      "transaction_hash": "0xaa7f7a4c68f759f5a1c28193ea0496997abf1c15ac124c4744059d1f5a28281b",
+      "block": 15442710,
+      "log_index": 5,
+      "amount_raw": "4963012533016294006",
+      "transaction": {
+        "status": "matched",
+        "checks": {
+          "transaction_hash": true,
+          "block_number": true,
+          "block_hash": true,
+          "chain_id": true
+        },
+        "block_hash": "0x0caaee1382a121a79b72eb382a5d1fb1157fbc4fb7afde9fff61cbcb232d0d03",
+        "transaction_index": "0x0"
+      },
+      "receipt": {
+        "status": "null_result"
+      },
+      "direct_logs": {
+        "status": "empty_result"
+      },
+      "block_receipts": {
+        "status": "empty_result"
+      },
+      "historical_state": {
+        "before_status": "state_pruned",
+        "after_status": "state_pruned",
+        "status": "state_pruned"
+      }
+    },
+    {
+      "token": "TKONE02",
+      "kind": "mint",
+      "transaction_hash": "0x9fa381885cad8fcfee3c75d496d241d40f40c5750079ac2187cace7941de92a3",
+      "block": 14872680,
+      "log_index": 5,
+      "amount_raw": "154775795661597631231652",
+      "transaction": {
+        "status": "matched",
+        "checks": {
+          "transaction_hash": true,
+          "block_number": true,
+          "block_hash": true,
+          "chain_id": true
+        },
+        "block_hash": "0x2c15cdee14be649073f3a9638f70a9d9757d4b551f5d6d424950f2d23928ae71",
+        "transaction_index": "0x0"
+      },
+      "receipt": {
+        "status": "null_result"
+      },
+      "direct_logs": {
+        "status": "empty_result"
+      },
+      "block_receipts": {
+        "status": "empty_result"
+      },
+      "historical_state": {
+        "before_status": "state_pruned",
+        "after_status": "state_pruned",
+        "status": "state_pruned"
+      }
+    },
+    {
+      "token": "TKONE02",
+      "kind": "mint",
+      "transaction_hash": "0xa349152ea4bb48f665c0e4ecab727e447ea4e3fe7c1c4f078eb6e757058df63f",
+      "block": 14805611,
+      "log_index": 5,
+      "amount_raw": "99558357787552418241739",
+      "transaction": {
+        "status": "matched",
+        "checks": {
+          "transaction_hash": true,
+          "block_number": true,
+          "block_hash": true,
+          "chain_id": true
+        },
+        "block_hash": "0x63ce56380f7a387b1ec2bbf130f79d9f76a506486052e26c87e8911f035c3eea",
+        "transaction_index": "0x0"
+      },
+      "receipt": {
+        "status": "null_result"
+      },
+      "direct_logs": {
+        "status": "empty_result"
+      },
+      "block_receipts": {
+        "status": "empty_result"
+      },
+      "historical_state": {
+        "before_status": "state_pruned",
+        "after_status": "state_pruned",
+        "status": "state_pruned"
+      }
+    }
+  ],
+  "chain_id": 72957,
+  "latest_block": {
+    "status": "available",
+    "result": "0x1056561"
+  },
+  "summary": {
+    "transaction": {
+      "matched": 4
+    },
+    "receipt": {
+      "null_result": 4
+    },
+    "direct_logs": {
+      "empty_result": 4
+    },
+    "block_receipts": {
+      "empty_result": 4
+    },
+    "historical_state": {
+      "state_pruned": 4
+    }
+  },
+  "historical_state_calls": {
+    "state_pruned": 8
+  },
+  "processed_events": 4,
+  "rpc_request_count": 26,
+  "finished_at_utc": "2026-12-24T19:01:03.998391+00:00",
+  "raw_rpc_capture_sha256": "e1f04ae747306df3c2e03c44e589157f51a63ede0678a9b51b569dc9a20dd31c",
+  "limitations": [
+    "Transaction retrieval does not establish execution success.",
+    "Empty or null RPC results do not prove event absence.",
+    "State pruning does not establish why receipts are unavailable.",
+    "Block-level supply changes do not establish transaction attribution.",
+    "Explorer-indexed events remain distinct from RPC-confirmed logs."
+  ]
+}
