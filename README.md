@@ -25,9 +25,13 @@ The table describes available infrastructure and documented examples. It is not 
 | Canton | Institutional securities settlement and collateral workflows | Tradeweb reported a tokenized US Treasury transaction against USDCx in July 2026 | Application access, connectivity and cash-leg settlement |
 | Rayls | Public EVM issuance and institution-operated private ledgers | TokenOne's NF01–NF03 debentures on Rayls Public Chain | Issuer-level controls, legal documentation and which privacy environment is deployed |
 
+![Blockchain comparison showing RWA use cases and on-chain contract checks](assets/rwa-blockchain-comparison.svg)
+
 Sources: [BUIDL Ethereum launch][buidl-eth], [BUIDL multi-chain expansion][buidl-sol], [BENJI contracts][benji], [Base][base], [Arbitrum One][arb], [Polygon PoS][polygon], [Avalanche C-Chain][avax], [Avalanche L1s][avax-l1], [Stellar asset issuance][stellar], [Canton transaction][canton], [Rayls TokenOne announcement][tokenone] and [Rayls Sovereign][sovereign].
 
 A fund token, a receivables security and a collateralized lending position do not necessarily have the same economic or legal rights. Comparing raw token counts across those products would not establish which network has more assets under management.
+
+
 
 ### What institutional issuers assess
 
@@ -188,6 +192,8 @@ See the [verification script](scripts/rayls_rwa_verify.py), [results](data/rayls
 
 [Inference] The supply changes can be checked against publicly indexed transfer events without access to an issuer's internal accounting system. This does not establish whether the sampled TKONE tokens represent receivables or any other off-chain assets.
 
+![Rayls 34-day token supply analysis showing NF debentures, TKONE supply reconciliation and historical RPC verification results](assets/rayls-rwa-evidence.svg)
+
 ## 4. Where Rayls fits
 
 [Documented] Rayls separates its institutional private-ledger environment from its public chain:
@@ -199,6 +205,8 @@ See the [verification script](scripts/rayls_rwa_verify.py), [results](data/rayls
 | Rayls Public Chain | Permissionless EVM Layer 1 for public smart contracts and distribution |
 | Enygma Sovereign | Private transfers and delivery-versus-payment within Rayls Private Networks |
 | Enygma Public | Testnet pilot for shielded public-chain payments, with auditor visibility |
+
+![Rayls institutional architecture showing separate Sovereign ledgers, Private Network Hub, Public Chain and Enygma privacy environments](assets/rayls-architecture.svg)
 
 Sources: [Rayls architecture][architecture], [Rayls Sovereign][sovereign], [Enygma Sovereign][enygma-sovereign], [Enygma Public][enygma-public].
 
